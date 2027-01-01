@@ -158,6 +158,10 @@ Requires Python 3.10+. Works on macOS, Linux, and Windows.
 
 Issues and PRs are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Who built this
+
+I'm Usama Rehman, an independent systems and AI engineer. I build custom CRMs, AI phone agents and coded automations, deploy each one on its own server and stay on to run it. If you want AI tooling or automations built around how your team works, [start a project](https://www.usamarehman.dev/#contact).
+
 ## License
 
 MIT
